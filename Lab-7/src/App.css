@@ -1,0 +1,37 @@
+.app {
+  width: 350px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.display h1 {
+  font-size: 32px;
+  margin-bottom: 60px;
+}
+
+.counter {
+  font-size: 48px;
+  margin-bottom: 100px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  color:forestgreen;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  padding: 6px 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.increment {
+  background-color: green;
+}
+
+.decrement {
+  background-color: red;
+}
